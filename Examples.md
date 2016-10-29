@@ -11,3 +11,8 @@ Here are some example apps that have a launch config set up for debugging in VS 
 ###[skolmer/react-hot-boilerplate-vscode](https://github.com/skolmer/react-hot-boilerplate-vscode)
 * Webpack
 * React
+
+
+###[TimBo93/MinimalTsAngularSPA](https://github.com/TimBo93/MinimalTsAngularSPA)
+ * Angular 1
+ * Webpack

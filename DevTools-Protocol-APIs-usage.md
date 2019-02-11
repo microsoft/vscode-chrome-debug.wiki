@@ -10,4 +10,5 @@ this.chrome.Network.enable
 this.chrome.Network.setCacheDisabled
 this.chrome.Overlay.setPausedInDebuggerMessage
 this.chrome.Overlay.setPausedInDebuggerMessage
+
 ```
